@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Paxos.Monitor", "Paxos.Monitor.csproj", "{493EDEC0-182A-42FD-A47C-D0B828053DE2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Paxos.Node", "..\Paxos.Node\Paxos.Node.csproj", "{C5E7036B-1556-4ED1-824E-C946D6AD61C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Paxos.Shared", "..\Paxos.Shared\Paxos.Shared.csproj", "{4E569679-1840-43E6-BC9A-4B09E6444C0A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementy rozwiązania", "Elementy rozwiązania", "{8FB176BD-0036-D269-15EA-F86E90622887}"
+	ProjectSection(SolutionItems) = preProject
+		nodes.json = nodes.json
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{493EDEC0-182A-42FD-A47C-D0B828053DE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{493EDEC0-182A-42FD-A47C-D0B828053DE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{493EDEC0-182A-42FD-A47C-D0B828053DE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{493EDEC0-182A-42FD-A47C-D0B828053DE2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5E7036B-1556-4ED1-824E-C946D6AD61C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5E7036B-1556-4ED1-824E-C946D6AD61C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5E7036B-1556-4ED1-824E-C946D6AD61C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5E7036B-1556-4ED1-824E-C946D6AD61C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E569679-1840-43E6-BC9A-4B09E6444C0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E569679-1840-43E6-BC9A-4B09E6444C0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E569679-1840-43E6-BC9A-4B09E6444C0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E569679-1840-43E6-BC9A-4B09E6444C0A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8381D4DC-A6B4-48CB-B7B8-326DC1C18F5D}
+	EndGlobalSection
+EndGlobal

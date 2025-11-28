@@ -1,0 +1,10 @@
+[
+  { "NodeId": 0, "Port": 5000, "IsLeader": true  },
+  { "NodeId": 1, "Port": 5001, "IsLeader": false },
+  { "NodeId": 2, "Port": 5002, "IsLeader": false },
+  { "NodeId": 3, "Port": 5003, "IsLeader": false },
+  { "NodeId": 4, "Port": 5004, "IsLeader": false },
+  { "NodeId": 5, "Port": 5005, "IsLeader": false },
+  { "NodeId": 6, "Port": 5006, "IsLeader": false },
+  { "NodeId": 7, "Port": 5007, "IsLeader": false }
+]
